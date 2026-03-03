@@ -1,0 +1,852 @@
+html {
+	scroll-behavior: smooth;
+}html {
+	scroll-behavior: smooth;
+}
+
+
+
+
+/*******************************/
+
+body {
+	font-family: Arial, Helvetica, Sans-serif;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+@media (max-width:900px) {
+	.imgi {
+		max-width: 30%;
+	}
+	.top-right-decoration {
+		max-width: 30%;
+	}
+	.top-left-decoration {
+		max-width: 30%;
+	}
+}
+
+.top-right-decoration {
+	position: absolute;
+	top: 0;
+	right: 0;
+	display: block;
+}
+
+.top-left-decoration {
+	position: absolute;
+	top: 0;
+	left: 0;
+	display: block;
+}
+
+.title h1 {
+	font-family: 'Dancing Script', cursive;
+	font-weight: bold;
+	font-style: normal;
+	font-size: 65px;
+	margin: 30px 0;
+	color: #674ea7;
+	padding: 10px;
+
+}
+
+.title h2 {
+	font-family: 'Dancing Script', cursive;
+	font-weight: bold;
+	font-style: normal;
+	margin: 0;
+	padding: 0;
+	font-size: 24px;
+	color: #e25c67;
+	line-height: 1;
+}
+
+.dance-med {
+	font-family: 'Dancing Script', cursive;
+	font-weight: bolder;
+	font-style: normal;
+	font-size: 32px;
+	color: #674ea7;
+	margin: 16px;
+	text-align: center;
+}
+
+.title h3 {
+	font-weight: 300;
+	text-transform: uppercase;
+	letter-spacing: 5px;
+	font-size: 24px;
+	color: #674ea7;
+	margin-top: 5px;
+}
+
+.title p {
+	color: #564861;
+	margin: 30px 0 20px;
+	text-transform: uppercase;
+	letter-spacing: 3px;
+	font-size: 16px;
+}
+
+.wrap {
+	display: -webkit-flex;
+	display: flex;
+	-webkit-flex-wrap: wrap;
+	flex-wrap: wrap;
+	-webkit-justify-content: center;
+	justify-content: center;
+	-webkit-align-items: center;
+	align-items: center;
+	/* padding: 20px; */
+	text-align: center;
+	/* min-height:100%; */
+}
+
+
+/** **/
+
+* {
+	/* margin: 0;
+    padding: 0; */
+	font-family: 'Arvo', serif;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+}
+
+.title {
+	margin-bottom: 10px;
+}
+
+#time {
+	width: auto;
+	height: auto;
+	padding: 10px;
+	/* transparent for overlay video */
+	border-radius: 25px;
+	font-size: 20px;
+	margin: 20px auto;
+}
+
+/* stylish countdown container */
+.countdown {
+	perspective: 1000px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 12px;
+}
+
+.countdown .block {
+	position: relative;
+	padding: 20px 15px;
+	background: linear-gradient(135deg, #ff758c, #ff7eb3);
+	color: #ffffff;
+	border-radius: 12px;
+	min-width: 90px;
+	text-align: center;
+	box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+	transition: transform 0.3s ease;
+}
+
+.countdown .block .number {
+	display: block;
+	font-size: 2.5rem;
+	font-weight: 800;
+}
+
+.countdown .block .label {
+	display: block;
+	font-size: 0.8rem;
+	margin-top: 5px;
+	text-transform: uppercase;
+	opacity: 0.9;
+}
+
+.countdown .flip {
+	animation: flip 0.6s ease forwards;
+}
+
+@keyframes flip {
+	0% { transform: rotateX(0deg); }
+	50% { transform: rotateX(-90deg); }
+	100% { transform: rotateX(0deg); }
+}
+
+.venue {
+	width: auto;
+	height: auto;
+	background-color: #674ea7;
+	border-radius: 16px;
+	text-align: center;
+	color: #fff;
+	padding: 8px;
+	margin-right: 8px;
+}
+
+.venue a {
+	text-decoration: none;
+	color: #fff;
+}
+
+.container {
+	display: flex;
+	/* grid-template-columns: 1fr 1fr; */
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+.block {
+	width: 180px;
+	height: 160px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	color: #fff;
+
+	/* @media screen and (min-width: 560px) {
+		width: 135px;
+		height: 120px;
+	  } */
+	 
+}
+
+.days {
+	background: linear-gradient(90deg, #b33a46, #9b313c);
+}
+
+.hours {
+	background: linear-gradient(90deg, #a7c3cd, #90a9b2);
+}
+
+.minutes {
+	background-color: #874562;
+}
+
+.seconds {
+	background-color: #145689;
+}
+
+.date {
+	color: #874562;
+	font-weight: 900;
+}
+
+.place {
+	color: #874562;
+	font-weight: 900;
+}
+
+.footer {
+	color: #564861;
+	text-align: center;
+	font-size: 16px;
+	margin: 20px;
+}
+
+.phone {
+	color: #874562
+}
+
+.end-msg {
+	width: auto;
+	height: auto;
+	padding: 12px;
+	background: linear-gradient(90deg, #b33a46, #9b313c);
+	border-radius: 20px;
+	font-size: 14px;
+	color: #fff;
+	font-size: 24px;
+}
+
+a {
+	text-decoration: none;
+}
+
+.happiness {
+	color: #874562;
+	font-size: 24px;
+	font-weight: bold;
+	text-align: center;
+	margin-bottom: 10px;
+}
+
+.instagram {
+	color: #874562;
+}
+
+.music {
+	display: none;
+}
+
+.actions {
+	display: flex;
+	font-size: 15px;
+	letter-spacing: 0pt;
+
+}
+
+
+
+
+
+  
+@media only screen and (max-width: 768px) {
+
+	.video-container {
+		overflow: hidden;
+		position: relative;
+		width:100%;
+	}
+	
+	.video-container::after {
+		padding-top: 56.25%;
+		display: block;
+		content: '';
+	}
+	
+	.video-container iframe {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+	}
+
+	.block{
+	width: 90px;
+	height: 80px;
+	/* display: grid; */
+	font-size: 16px;
+	}
+
+  }
+
+
+
+  @media only screen and (max-width: 400px) {
+
+	.video-container {
+		overflow: hidden;
+		position: relative;
+		width:100%;
+	}
+	
+	.video-container::after {
+		padding-top: 56.25%;
+		display: block;
+		content: '';
+	}
+	
+	.video-container iframe {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+	}
+
+	.block{
+	width: 75px;
+	height: 65px;
+	/* display: grid; */
+	
+	font-size: 12px;
+	}
+
+  }
+ 
+
+
+  /* .body2 {
+	background: Lavender;
+	height: 2%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+  }  */
+
+
+  
+.wrapper {
+	display: grid;
+	grid-template-columns: repeat(3, 100%);
+	overflow: hidden;
+	scroll-behavior: smooth;
+  }
+  .wrapper section {
+	width: 100%;
+	position: relative;
+	display: grid;
+	grid-template-columns: repeat(5, auto);
+	margin: 20px 0;
+	gap: 15px 10px;
+  }
+  .wrapper section .item {
+	/* width: max-content; */
+	padding: 0 2px;
+	transition: 250ms all;
+  }
+  .wrapper section .item:hover {
+	margin: 0 40px;
+	transform: scale(1.2);
+  }
+  .wrapper section a {
+	position: absolute;
+	color: #fff;
+	text-decoration: none;
+	font-size: 6em;
+	background: black;
+	width: 80px;
+	padding: 20px;
+	text-align: center;
+	z-index: 1;
+  }
+  .wrapper section a:nth-of-type(1) {
+	top: 0;
+	bottom: 0;
+	left: 0;
+	background: linear-gradient(-90deg, rgba(0, 0, 0, 0) 0%, black 100%);
+  }
+  .wrapper section a:nth-of-type(2) {
+	top: 0;
+	bottom: 0;
+	right: 0;
+	background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, black 100%);
+  }
+  @media only screen and (max-width: 600px) {
+	a.arrow__btn {
+	  display: none;
+	}
+} 
+
+
+
+
+
+  .tile__img {
+	max-width: 65%;
+	text-align: center;
+	height: auto;
+	object-fit: cover;
+  }
+
+
+  blockquote {
+	position: relative;
+	padding-left: 30px;
+	font-weight: 600;
+	color: #373A63;
+	padding: 1em;
+	padding-right: 0.25em;
+	margin-left: 2.25em;
+	margin-right: 0.2em;
+	max-width: 35em;
+	font-size: 15px;
+  }
+  blockquote::before {
+		content: "“";
+		font-family: serif;
+		position: absolute;
+		right: 100%;
+		font-size: 75px;
+		line-height: 0px;
+		top: 50px;
+		color: #674ea7;
+		animation: dancing 1s linear infinite;
+		display: inline-block;
+		transform: rotate(13deg);
+	}
+	blockquote::after {
+		content: '';
+		display: block;
+		position: absolute;
+		top: 100%;
+		width: 80px;
+		height: 5px;
+		background: #e56d39;
+		left: 1em;
+	}
+
+	@keyframes dancing {
+		0% {
+		  transform: rotate(13deg) scale(1.25);
+		}
+	  
+		25% {
+		  transform: rotate(0deg);
+		}
+	  
+		50% {
+		  transform: rotate(-13deg) scale(1.25);
+		}
+	  
+		75% {
+		  transform: rotate(0deg);
+		}
+	  
+		100% {
+		  transform: rotate(13deg) scale(1.25);
+		}
+	  }
+     body {
+	background: linear-gradient(to bottom, #fff, #f9f3ff);
+}
+body {
+	animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+/* ===== CINEMATIC BACKGROUND VIDEO ===== */
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -2;
+}
+
+.video-background video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Dark overlay for cinematic effect */
+.video-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.65)
+    );
+    z-index: -1;
+}
+.title h1,
+.title h2,
+.title h3,
+.title p,
+.dance-med,
+.footer,
+.happiness {
+    color: white;
+}
+.title h1 {
+    text-shadow: 0 0 15px rgba(255,255,255,0.6);
+}
+body {
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.video-overlay {
+    backdrop-filter: blur(2px);
+}
+
+/* === premium countdown & effects === */
+:root {
+    --bg-light: #111;
+    --bg-dark: #000;
+    --card-bg: rgba(255,255,255,0.1);
+    --card-border: rgba(255,255,255,0.2);
+    --accent: #ff758c;
+    --accent2: #ff7eb3;
+    --text-light: #fff;
+    --text-dark: #222;
+}
+body {
+    animation: gradientBG 15s ease infinite;
+    background: linear-gradient(120deg, #2b5876, #4e4376);
+    background-size: 400% 400%;
+    color: var(--text-light);
+    transition: background 0.5s, color 0.5s;
+}
+body.dark {
+    background: linear-gradient(120deg, #000, #222);
+    color: var(--text-light);
+}
+@keyframes gradientBG {
+    0% {background-position:0% 50%;}
+    50% {background-position:100% 50%;}
+    100% {background-position:0% 50%;}
+}
+
+/* sparkles */
+.sparkles {
+    position:fixed;
+    top:0; left:0; right:0; bottom:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:1;
+}
+.sparkle {
+    position:absolute;
+    width:4px; height:4px;
+    background: rgba(255,255,255,0.8);
+    border-radius:50%;
+    animation: sparkle 4s linear infinite;
+}
+@keyframes sparkle {
+    0% {transform: translateY(0) scale(0.5); opacity:1;}
+    100% {transform: translateY(-100vh) scale(1.5); opacity:0;}
+}
+
+/* confetti */
+.confetti {
+    position:fixed;
+    top:0;
+    width:8px;
+    height:8px;
+    opacity:0.9;
+    z-index:9999;
+    animation: confetti-fall 3s linear forwards;
+}
+@keyframes confetti-fall {
+    to {transform: translateY(100vh) rotate(360deg); opacity:0;}
+}
+
+/* countdown wrapper */
+.countdown-wrapper {
+    position: relative;
+    padding: 40px 20px;
+    z-index: 2;
+    max-width: 900px;
+    margin: 0 auto 40px;
+}
+.countdown-heading {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+    position: relative;
+    display:inline-block;
+}
+.countdown-heading .underline {
+    display:block;
+    margin:6px auto 0;
+    width:120px;
+    height:3px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    animation: underline 2s ease-in-out infinite;
+}
+@keyframes underline {
+    0%,100% {transform: scaleX(0);} 50% {transform: scaleX(1);} }
+
+.controls {
+    position:absolute;
+    top:0; right:10px;
+}
+.icon {
+    background: none;
+    border: none;
+    color: var(--text-light);
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+/* countdown cards (glassmorphism) */
+.countdown {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+.countdown .card {
+    position: relative;
+    backdrop-filter: blur(12px);
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 20px 15px;
+    min-width: 120px;
+    text-align:center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.countdown .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 60px rgba(255,255,255,0.3);
+}
+.countdown .number {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--text-light);
+    font-family: 'Arvo', serif;
+    position: relative;
+    top: 8px; /* moved up so number sits mid-ring */
+}
+.countdown .label {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin-top:18px; /* pushed further down to avoid overlap */
+    text-transform:uppercase;
+}
+
+/* ring progress */
+.ring { width:80px; height:80px; position:absolute; top:15px; left:calc(50% - 40px); transform:rotate(-90deg); }
+.ring circle { fill:none; stroke-width:5; }
+.ring .ring-bg { stroke: rgba(255,255,255,0.1); }
+.ring .ring-progress { stroke: var(--accent); stroke-dasharray: 283; stroke-dashoffset: 283; transition: stroke-dashoffset 1s linear; }
+
+/* pop animation on change */
+.pop { animation: pop 0.4s ease forwards; }
+@keyframes pop { 0%{transform:scale(1);}50%{transform:scale(1.2);}100%{transform:scale(1);} }
+
+/* micro interactions for seconds */
+@keyframes bounce {0%{transform:translateY(0);}30%{transform:translateY(-8px);}50%{transform:translateY(0);}80%{transform:translateY(-4px);}100%{transform:translateY(0);}}
+.bounce { animation: bounce 0.6s ease forwards; }
+
+@keyframes pulseGlow {0%,100%{box-shadow:0 0 0 rgba(255,255,255,0); transform:scale(1);}50%{box-shadow:0 0 18px rgba(255,255,255,0.8); transform:scale(1.02);} }
+.glow { animation: pulseGlow 0.6s ease forwards; }
+
+/* ensure glow visible regardless of card background */
+.card.glow { border: 1px solid rgba(255,255,255,0.5); }
+
+@keyframes ringExpand {0%{transform:scale(1) rotate(-90deg);}50%{transform:scale(1.05) rotate(-90deg);}100%{transform:scale(1) rotate(-90deg);} }
+.ring-expand .ring { animation: ringExpand 0.6s ease forwards; }
+
+
+
+/* fade in wrapper */
+.countdown-wrapper { opacity:0; animation: fadeInEntry 1.5s forwards; }
+@keyframes fadeInEntry { to{opacity:1;} }
+
+/* celebration end state */
+@keyframes celebrationZoom { from{transform:scale(0.5); opacity:0;} to{transform:scale(1); opacity:1;} }
+@keyframes celebrationFade { 0%{opacity:1;} 100%{opacity:0.3;} }
+
+.countdown-wrapper.celebration {
+    animation: celebrationZoom 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards,
+               celebrationFade 2s ease-in 1s forwards;
+}
+
+.countdown-heading.celebration {
+    font-size: 3.2rem;
+    color: #ffd700;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+    animation: celebrationZoom 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.countdown { transition: all 0.8s ease; }
+.countdown.celebration { opacity: 0; filter: blur(4px); }
+
+/* gold confetti */
+.confetti-gold {
+    background: #ffd700 !important;
+    box-shadow: 0 0 4px rgba(255, 215, 0, 0.8);
+}
+
+/* dark mode overrides */
+body.dark .card { background: rgba(0,0,0,0.3); border-color: rgba(255,255,255,0.2); }
+body.dark .countdown-heading, body.dark .icon { color: var(--text-light); }
+
+/* responsive adjustments */
+@media(max-width:600px){ .countdown .card { min-width: 90px; padding:15px; } .countdown-heading{font-size:2rem;} }
+.footer {
+    color: #fff;           /* or whatever contrasts with the background */
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* WhatsApp button styling */
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #25D366, #20ba5a);
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+}
+
+.whatsapp-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.6);
+    background: linear-gradient(135deg, #20ba5a, #1aa84d);
+}
+
+.whatsapp-btn i {
+    font-size: 1.8rem;
+    color: white;
+}
+
+/* Social buttons container */
+.social-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 12px;
+}
+
+/* Instagram button styling */
+.instagram-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #E1306C, #C13584);
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(225, 48, 108, 0.4);
+}
+
+.instagram-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(225, 48, 108, 0.6);
+    background: linear-gradient(135deg, #C13584, #A01056);
+}
+
+.instagram-btn i {
+    font-size: 1.8rem;
+    color: white;
+}
+
+/* Gmail/Email button styling */
+.gmail-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #D14836, #EA4335);
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(209, 72, 54, 0.4);
+}
+
+.gmail-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(209, 72, 54, 0.6);
+    background: linear-gradient(135deg, #EA4335, #C4382B);
+}
+
+.gmail-btn i {
+    font-size: 1.8rem;
+    color: white;
+}
